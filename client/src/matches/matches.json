@@ -3,6 +3,168 @@
   "leagueName": "Munaliiga Season 3",
   "matches": [
     {
+      "direName": "Where Halo Lobby",
+      "direPicks": [
+        {
+          "localizedName": "Death Prophet",
+          "name": "death_prophet"
+        },
+        {
+          "localizedName": "Sven",
+          "name": "sven"
+        },
+        {
+          "localizedName": "Crystal Maiden",
+          "name": "crystal_maiden"
+        },
+        {
+          "localizedName": "Jakiro",
+          "name": "jakiro"
+        },
+        {
+          "localizedName": "Night Stalker",
+          "name": "night_stalker"
+        }
+      ],
+      "direScore": 24,
+      "durationSeconds": 2551,
+      "matchId": 9109748285,
+      "radiantName": "Muffalonit",
+      "radiantPicks": [
+        {
+          "localizedName": "Dragon Knight",
+          "name": "dragon_knight"
+        },
+        {
+          "localizedName": "Lich",
+          "name": "lich"
+        },
+        {
+          "localizedName": "Shadow Shaman",
+          "name": "shadow_shaman"
+        },
+        {
+          "localizedName": "Underlord",
+          "name": "abyssal_underlord"
+        },
+        {
+          "localizedName": "Bloodseeker",
+          "name": "bloodseeker"
+        }
+      ],
+      "radiantScore": 27,
+      "radiantWin": true,
+      "startTime": 1795903517
+    },
+    {
+      "direName": "Where Halo Lobby",
+      "direPicks": [
+        {
+          "localizedName": "Viper",
+          "name": "viper"
+        },
+        {
+          "localizedName": "Crystal Maiden",
+          "name": "crystal_maiden"
+        },
+        {
+          "localizedName": "Winter Wyvern",
+          "name": "winter_wyvern"
+        },
+        {
+          "localizedName": "Tidehunter",
+          "name": "tidehunter"
+        },
+        {
+          "localizedName": "Gyrocopter",
+          "name": "gyrocopter"
+        }
+      ],
+      "direScore": 20,
+      "durationSeconds": 2876,
+      "matchId": 9109665267,
+      "radiantName": "Muffalonit",
+      "radiantPicks": [
+        {
+          "localizedName": "Witch Doctor",
+          "name": "witch_doctor"
+        },
+        {
+          "localizedName": "Luna",
+          "name": "luna"
+        },
+        {
+          "localizedName": "Lion",
+          "name": "lion"
+        },
+        {
+          "localizedName": "Monkey King",
+          "name": "monkey_king"
+        },
+        {
+          "localizedName": "Underlord",
+          "name": "abyssal_underlord"
+        }
+      ],
+      "radiantScore": 33,
+      "radiantWin": true,
+      "startTime": 1795898945
+    },
+    {
+      "direName": "Muffalonit",
+      "direPicks": [
+        {
+          "localizedName": "Lion",
+          "name": "lion"
+        },
+        {
+          "localizedName": "Viper",
+          "name": "viper"
+        },
+        {
+          "localizedName": "Vengeful Spirit",
+          "name": "vengefulspirit"
+        },
+        {
+          "localizedName": "Dawnbreaker",
+          "name": "dawnbreaker"
+        },
+        {
+          "localizedName": "Sven",
+          "name": "sven"
+        }
+      ],
+      "direScore": 48,
+      "durationSeconds": 4470,
+      "matchId": 9109527120,
+      "radiantName": "Where Halo Lobby",
+      "radiantPicks": [
+        {
+          "localizedName": "Witch Doctor",
+          "name": "witch_doctor"
+        },
+        {
+          "localizedName": "Lich",
+          "name": "lich"
+        },
+        {
+          "localizedName": "Necrophos",
+          "name": "necrolyte"
+        },
+        {
+          "localizedName": "Slardar",
+          "name": "slardar"
+        },
+        {
+          "localizedName": "Luna",
+          "name": "luna"
+        }
+      ],
+      "radiantScore": 51,
+      "radiantWin": true,
+      "startTime": 1795892736
+    },
+    {
       "direName": "March of the Munas",
       "direPicks": [
         {
@@ -2379,5 +2541,5 @@
       "startTime": 1790868600
     }
   ],
-  "updatedAt": "2026-11-28T03:47:59Z"
+  "updatedAt": "2026-11-29T02:54:47Z"
 }
