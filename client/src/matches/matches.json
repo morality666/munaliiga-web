@@ -3,6 +3,168 @@
   "leagueName": "Munaliiga Season 3",
   "matches": [
     {
+      "direName": "Hells kitchen",
+      "direPicks": [
+        {
+          "localizedName": "Abaddon",
+          "name": "abaddon"
+        },
+        {
+          "localizedName": "Shadow Shaman",
+          "name": "shadow_shaman"
+        },
+        {
+          "localizedName": "Dawnbreaker",
+          "name": "dawnbreaker"
+        },
+        {
+          "localizedName": "Monkey King",
+          "name": "monkey_king"
+        },
+        {
+          "localizedName": "Dragon Knight",
+          "name": "dragon_knight"
+        }
+      ],
+      "direScore": 39,
+      "durationSeconds": 2851,
+      "matchId": 9111115191,
+      "radiantName": "Muffalonit",
+      "radiantPicks": [
+        {
+          "localizedName": "Death Prophet",
+          "name": "death_prophet"
+        },
+        {
+          "localizedName": "Luna",
+          "name": "luna"
+        },
+        {
+          "localizedName": "Tusk",
+          "name": "tusk"
+        },
+        {
+          "localizedName": "Lina",
+          "name": "lina"
+        },
+        {
+          "localizedName": "Winter Wyvern",
+          "name": "winter_wyvern"
+        }
+      ],
+      "radiantScore": 24,
+      "radiantWin": false,
+      "startTime": 1795980259
+    },
+    {
+      "direName": "Hells kitchen",
+      "direPicks": [
+        {
+          "localizedName": "Undying",
+          "name": "undying"
+        },
+        {
+          "localizedName": "Crystal Maiden",
+          "name": "crystal_maiden"
+        },
+        {
+          "localizedName": "Necrophos",
+          "name": "necrolyte"
+        },
+        {
+          "localizedName": "Shadow Shaman",
+          "name": "shadow_shaman"
+        },
+        {
+          "localizedName": "Terrorblade",
+          "name": "terrorblade"
+        }
+      ],
+      "direScore": 35,
+      "durationSeconds": 2719,
+      "matchId": 9111018158,
+      "radiantName": "Muffalonit",
+      "radiantPicks": [
+        {
+          "localizedName": "Death Prophet",
+          "name": "death_prophet"
+        },
+        {
+          "localizedName": "Phantom Assassin",
+          "name": "phantom_assassin"
+        },
+        {
+          "localizedName": "Dragon Knight",
+          "name": "dragon_knight"
+        },
+        {
+          "localizedName": "Lion",
+          "name": "lion"
+        },
+        {
+          "localizedName": "Snapfire",
+          "name": "snapfire"
+        }
+      ],
+      "radiantScore": 17,
+      "radiantWin": false,
+      "startTime": 1795975906
+    },
+    {
+      "direName": "Muffalonit",
+      "direPicks": [
+        {
+          "localizedName": "Death Prophet",
+          "name": "death_prophet"
+        },
+        {
+          "localizedName": "Outworld Devourer",
+          "name": "obsidian_destroyer"
+        },
+        {
+          "localizedName": "Tusk",
+          "name": "tusk"
+        },
+        {
+          "localizedName": "Luna",
+          "name": "luna"
+        },
+        {
+          "localizedName": "Mirana",
+          "name": "mirana"
+        }
+      ],
+      "direScore": 49,
+      "durationSeconds": 2488,
+      "matchId": 9110917059,
+      "radiantName": "Hells kitchen",
+      "radiantPicks": [
+        {
+          "localizedName": "Lich",
+          "name": "lich"
+        },
+        {
+          "localizedName": "Phantom Assassin",
+          "name": "phantom_assassin"
+        },
+        {
+          "localizedName": "Jakiro",
+          "name": "jakiro"
+        },
+        {
+          "localizedName": "Broodmother",
+          "name": "broodmother"
+        },
+        {
+          "localizedName": "Legion Commander",
+          "name": "legion_commander"
+        }
+      ],
+      "radiantScore": 20,
+      "radiantWin": false,
+      "startTime": 1795971663
+    },
+    {
       "direName": "Where Halo Lobby",
       "direPicks": [
         {
@@ -2541,5 +2703,5 @@
       "startTime": 1790868600
     }
   ],
-  "updatedAt": "2026-11-29T02:54:47Z"
+  "updatedAt": "2026-11-29T20:46:56Z"
 }
