@@ -1,10 +1,12 @@
 name: Fetch league match results
 
 on:
-  # Nightly at midnight Finnish winter time (22:00 UTC; 01:00 in summer time). A run without
-  # new games commits nothing and does not redeploy. Comment this out between seasons.
-  schedule:
-    - cron: "0 22 * * *"
+  # Off between seasons. While a season is running, uncomment the schedule to run nightly at
+  # midnight Finnish winter time (22:00 UTC; 01:00 in summer time), after setting the new
+  # season's VITE_DOTA_LEAGUE_ID and VITE_SEASON_NUMBER in client/.env.production. A run
+  # without new games commits nothing and does not redeploy.
+  # schedule:
+  #   - cron: "0 22 * * *"
   workflow_dispatch:
 
 permissions:

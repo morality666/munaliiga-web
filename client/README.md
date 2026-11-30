@@ -36,8 +36,10 @@ variables are bundled into the public site, so they must never contain secrets.
 which needs no API key. It adds new games to `src/matches/matches.json` and
 their ids to the fixture's `matchIds` in `notes/schedule/season-<n>.csv` or
 `notes/schedule/playoffs.csv`. The
-`Fetch league match results` workflow runs it every night at midnight Finnish
-time, commits any new results to `main` and redeploys. It is not part of `npm run build`, so builds
+`Fetch league match results` workflow runs it, commits any new results to
+`main` and redeploys. During a season it runs every night at midnight Finnish
+time; between seasons its schedule is commented out, and it can still be
+started by hand from the Actions tab. It is not part of `npm run build`, so builds
 work offline.
 
 The standings at `/standings` are calculated from those same results when the
